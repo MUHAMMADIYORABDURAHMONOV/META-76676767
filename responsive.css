@@ -1,0 +1,120 @@
+/* ==========================================================================
+   META IT SCHOOL — RESPONSIVE STYLESHEET (responsive.css)
+   Breakpoints: Desktop, Laptop, Tablet, Mobile (iPhone & Android)
+   ========================================================================== */
+
+/* Large Tablets & Small Laptops (< 1200px) */
+@media (max-width: 1199.98px) {
+    .meta-navbar .navbar-collapse {
+        padding-top: 1rem;
+        border-top: 1px solid var(--border-color);
+        margin-top: 0.75rem;
+    }
+
+    .nav-controls {
+        margin-top: 0.75rem;
+        padding-top: 0.75rem;
+        border-top: 1px solid var(--border-color);
+    }
+
+    .meta-hero-title {
+        font-size: 2.45rem;
+    }
+}
+
+/* Tablets (< 992px) */
+@media (max-width: 991.98px) {
+    .meta-hero {
+        padding: 3.25rem 0 3rem;
+        text-align: center;
+    }
+
+    .meta-hero-subtitle {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .meta-hero .d-flex.flex-wrap {
+        justify-content: center;
+    }
+
+    .meta-section {
+        padding: 3.5rem 0;
+    }
+
+    .meta-section-title {
+        font-size: 1.85rem;
+    }
+
+    .person-card-img {
+        height: 210px;
+    }
+}
+
+/* Mobile Devices (< 768px) */
+@media (max-width: 767.98px) {
+    .meta-hero-title {
+        font-size: 2rem;
+    }
+
+    .meta-hero-subtitle {
+        font-size: 1rem;
+    }
+
+    .meta-hero .btn-lg {
+        width: 100%;
+        padding: 0.7rem 1rem;
+        font-size: 1rem;
+    }
+
+    .meta-stat-num {
+        font-size: 1.55rem;
+    }
+
+    .course-card-img {
+        height: 175px;
+    }
+
+    .nav-controls {
+        flex-direction: column;
+        align-items: stretch !important;
+    }
+
+    .nav-controls .meta-lang-select,
+    .nav-controls #authGuestGroup,
+    .nav-controls #authUserGroup {
+        width: 100%;
+    }
+
+    #authGuestGroup .btn,
+    #authUserGroup .btn {
+        flex: 1;
+        min-height: 40px;
+    }
+}
+
+/* Small Phones (< 480px — iPhone SE / Compact Android) */
+@media (max-width: 479.98px) {
+    .meta-hero-title {
+        font-size: 1.72rem;
+    }
+
+    .meta-section-title {
+        font-size: 1.55rem;
+    }
+
+    .meta-filter-bar {
+        padding: 0.9rem;
+    }
+
+    .course-card-body {
+        padding: 1rem;
+    }
+
+    .btn {
+        min-height: 42px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
